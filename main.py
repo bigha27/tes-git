@@ -5,3 +5,9 @@ from teks import baca_indentitas
 
 print(hitung_luas_persegi(10))
 print(baca_indentitas())
+print(baca_indentitas())
+print(baca_indentitas())
+print(baca_indentitas())
+print(baca_indentitas())
+print(baca_indentitas())
+print(baca_indentitas())
